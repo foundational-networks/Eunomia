@@ -1,0 +1,16 @@
+# Vivado working directories and local reports
+/.Xil/
+/*.cache/
+/*.gen/
+/*.hw/
+/*.ip_user_files/
+/*.runs/
+/*.sim/
+/*.srcs/
+/reports/
+/*.jou
+/*.log
+/*.str
+/*.wdb
+/*.pb
+/*.backup.*
